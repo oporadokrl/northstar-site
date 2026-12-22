@@ -52,7 +52,7 @@ p { margin: 0 0 16px; }
 .button:hover { background: #ffffff; transform: translateY(-1px); }
 .button.ghost { background: transparent; color: var(--text); border-color: var(--line); }
 .button.ghost:hover { background: var(--surface-2); }
-.button.small { min-height: 36px; padding: 0 14px; font-size: 14px; }
+.button.small { min-height: 36px; padding: 0 14px; font-size: 14px; white-space: nowrap; }
 .button:focus-visible, a:focus-visible { outline: 2px solid var(--highlight); outline-offset: 3px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
 
@@ -103,7 +103,7 @@ p { margin: 0 0 16px; }
 footer { padding: 36px 0 48px; border-top: 1px solid var(--line); font-size: 14px; }
 footer p { margin-bottom: 8px; }
 
-@media (max-width: 1160px) {
+@media (max-width: 1260px) {
   .top nav { display: none; }
   .top .button { margin-left: auto; }
 }
